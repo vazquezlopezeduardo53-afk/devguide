@@ -1,4 +1,4 @@
-name: "Bug report"
+https://github.com/vazquezlopezeduardo53-afk/devguide/blob/main/.github%2FISSUE_TEMPLATE%2Fbug_report.ymlname: "Bug report"
 description: Create a report to help us improve the Python devguide
 title: "Bug: <title>"
 labels: ["type-bug"]
